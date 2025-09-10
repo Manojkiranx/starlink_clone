@@ -1,0 +1,369 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700;800&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  color: whitesmoke;
+  box-sizing: border-box;
+  font-family: "Fira Sans", sans-serif;
+  font-style: normal;
+}
+
+body{
+  
+  overflow-y: scroll;
+}
+
+header{
+  background: linear-gradient(to top, rgba(0,0,0,1), rgba(0,0,0,0)),
+    url('/starlink_home.webp') center/cover no-repeat;
+  background-position: top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  padding: 35px 42px;
+  margin-bottom: 10px;
+}
+
+.logo{
+  font-size: 22px;
+  margin: 0 30px;
+  font-weight: 500;
+  letter-spacing: 6px;
+}
+
+.l-items{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  font-size: 18px;
+}
+
+.r-items{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 18px;
+}
+
+.material-symbols-outlined{
+  font-weight: 300;
+}
+
+.head-caption-1{
+  text-align: center;
+  font-size: 35px;
+  font-weight: 300;
+  margin-top: 25px;
+}
+
+.sub-caption-1{
+  margin: 13px;
+  text-align: center;
+  font-size: 21px;
+}
+.bold-word{
+  font-weight: 600;
+}
+.small-caption{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 6px;
+  font-size: 10px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.cards{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.product-card{
+  height: 250px;
+  width: 550px;
+  margin: 50px 0 50px 0;
+  border-radius: 10px;
+  padding: 53px;
+  background: rgba(61, 61, 61, 0.2);
+  backdrop-filter: saturate(180%) blur(5px);
+  border: 0.5px solid rgb(71, 66, 66);
+}
+
+.product-card h1{
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.product-card p{
+  font-size: 16px;
+  font-weight: 300;
+  margin-top: 10px;
+  margin-bottom: 50px;
+}
+
+.product-card button{
+  padding: 10px 20px;
+  margin-right: 5px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 800px;
+}
+
+.card-btn-white{
+  border: none;
+  background-color: white;
+  color: black;
+  font-weight: bold;
+}
+
+.card-btn-black{
+  border: 1px solid white;
+  background: transparent 100%;
+  color: white;
+  font-weight: bold;
+}
+
+.caption-2{
+  background-color: black;
+  width: 100%;
+  padding: 150px;
+  text-align: center;
+}
+.head-caption-2{
+  font-size: 6.5vh;
+  margin-bottom: 15px;
+}
+.sub-caption-2{
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.link{
+  text-decoration: none;
+  font-weight: bold;
+  font-size:10px;
+}
+
+.page3{
+  width: 100%;
+  height: 800px;
+  background: url(/starlink_pg3.webp);
+  background-size: cover;
+}
+
+.page3-content{
+  width: 500px;
+  position: relative;
+  top: 150px;
+  left: 50px;
+}
+.head-caption-3{
+  font-size: 5.1vh;
+  margin-bottom: 20px;
+}
+.sub-caption-3{
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.page4{
+  width: 100%;
+  height: 800px;
+  background: url(/starlink_bg.jpg);
+  background-attachment: fixed;
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 20px;
+}
+
+.page4-text-content{
+  height: 650px;
+  width: 650px;
+  padding: 120px 100px;
+}
+
+.divider{
+  font-weight: 100;
+}
+.divider2{
+  font-weight: 100;
+  color: rgb(106, 106, 106);
+}
+
+.head-caption-4{
+  font-size: 5vh;
+  margin: 0 0 20px 0;
+}
+.page4-inn-text{
+  margin: 50px 0;
+  font-size: 13px;
+}
+.page4-link{
+  margin-top: 25px;
+}
+.page4-link a{
+  margin-right: 25px;
+}
+
+.page5{
+  width: 100%;
+  height: 800px;
+  background: url(/starlink_bg.jpg);
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 100px 20px;
+}
+
+.page5-text-content{
+  height: 650px;
+  width: 650px;
+  padding: 300px 100px 300px 0;
+}
+.page5-text-content p{
+  margin-top: 25px;
+}
+.head-caption-5{
+  font-size: 5vh;
+}
+
+.page6{
+  width: 100%;
+  height: 800px;
+  background: url(/starlink_pg6.webp);
+  display: flex;
+  flex-direction: column;
+  padding: 120px 30px;
+}
+.page6 button{
+  padding: 10px 20px;
+  margin-right: 5px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 800px;
+  border: 1px solid white;
+  background: transparent 100%;
+  color: white;
+  font-weight: bold;
+  width: fit-content;
+}
+.page6-content{
+  height: 250px;
+  width: 500px;
+}
+
+.head-caption-6{
+  font-size: 5vh;
+}
+.sub-caption-6{
+  font-size: 15px;
+  font-weight: 400;
+  margin: 30px 0;
+}
+
+.page7{
+  background: url(/starlink_bg.jpg);
+  background-attachment: fixed;
+  height: 700px;
+  width: 100%;
+}
+.page7-content{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 130px;
+}
+
+.page7-title{
+  text-align: center;
+}
+.head-caption-7{
+  font-size: 6.2vh;
+  margin: 10px;
+}
+.sub-caption-7{
+  font-size: 23px;
+  font-weight: 400;
+}
+.input-field{
+  margin-top: 60px;
+}
+
+.input-field label{
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+.page7-input{
+  color: white;
+  padding: 25px;
+  height: 55px;
+  width: 400px;
+  border-radius: 5px;
+  border: solid rgb(158, 158, 158);
+  background-color: rgb(46, 45, 45);
+  margin-right: 30px;
+  margin-bottom: 40px;
+  margin-top: 10px;
+}
+.input-field button{
+  height: 55px;
+  width: 200px;
+  border-radius: 5px;
+  background-color: white;
+  color: black;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.if-subcap{
+  text-align: center;
+}
+
+footer{
+  background-color: black;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 20px;
+}
+
+.footer-up-content{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.footerlist{
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.footer-lp{
+  font-weight: 400;
+}
+
+.footer-down-content{
+  display: flex;
+  justify-content: space-between;
+}
+
+.footerinput{
+  border: none;
+  border-bottom: 1px solid rgb(255, 255, 255);
+  background-color: black;
+}
+
+.highlighted{
+  font-size: small;
+  font-weight: 500;
+}
